@@ -1,0 +1,35 @@
+[tool.poetry]
+name = "bakery-table-order-backend"
+version = "0.1.0"
+description = "빵집 테이블오더 서비스 백엔드 API"
+authors = ["dev <dev@example.com>"]
+readme = "README.md"
+packages = [{include = "app"}]
+
+[tool.poetry.dependencies]
+python = "^3.12"
+fastapi = "^0.115.0"
+uvicorn = {extras = ["standard"], version = "^0.32.0"}
+aiosqlite = "^0.20.0"
+pyjwt = "^2.9.0"
+passlib = {extras = ["bcrypt"], version = "^1.7.4"}
+slowapi = "^0.1.9"
+sse-starlette = "^2.1.0"
+pydantic-settings = "^2.6.0"
+pillow = ">=10.4.0"
+python-multipart = "^0.0.12"
+boto3 = "^1.35.0"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^8.3.0"
+pytest-asyncio = ">=0.24.0"
+httpx = "^0.27.0"
+pytest-cov = "^6.0.0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]

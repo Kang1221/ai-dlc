@@ -297,3 +297,123 @@
 **Context**: INCEPTION - Units Generation, fully independent unit structure
 
 ---
+
+## NFR Requirements - User Request
+**Timestamp**: 2026-04-30T00:16:00Z
+**User Input**: "관련 API 생성해줘"
+**AI Response**: "사용자가 Unit 1(Backend API)의 코드 생성을 요청. 워크플로우에 따라 NFR Requirements → NFR Design → Code Generation 순서로 진행. NFR Requirements 단계 시작."
+**Context**: CONSTRUCTION - NFR Requirements, user requested API code generation for Unit 1
+
+---
+
+## NFR Requirements - Plan & Questions Created
+**Timestamp**: 2026-04-30T00:16:30Z
+**User Input**: N/A (automated phase)
+**AI Response**: "NFR Requirements Plan 생성 완료 (bakery-table-order-nfr-requirements-plan.md). 10개 명확화 질문 생성 (nfr-requirements-questions.md): API 응답 시간, 동시 접속 규모, 데이터 백업, 로깅 전략, 테스트 커버리지, Rate Limiting, CORS, 에러 응답 형식, 이미지 보안, 패키지 관리. 사용자 답변 대기."
+**Context**: CONSTRUCTION - NFR Requirements, Steps 1-4
+
+---
+
+## NFR Requirements - Answers Received & Analyzed
+**Timestamp**: 2026-04-30T00:17:00Z
+**User Input**: "질문 완료했어"
+**AI Response**: "10개 질문 답변 확인 완료. Q1:B(500ms), Q2:A(15명), Q3:B(일일 백업), Q4:A(콘솔 출력), Q5:B(서비스+리포지토리 75%), Q6:B(전체 API Rate Limiting), Q7:B(환경변수 CORS), Q8:A(FastAPI 기본 에러), Q9:C(매직바이트+리사이징), Q10:B(Poetry). 모순/모호성 없음. NFR Requirements 아티팩트 생성 완료."
+**Context**: CONSTRUCTION - NFR Requirements, Steps 5-6
+
+---
+
+## NFR Requirements - Artifacts Generated
+**Timestamp**: 2026-04-30T00:17:30Z
+**User Input**: N/A (artifact generation)
+**AI Response**: "NFR Requirements 아티팩트 생성 완료. nfr-requirements.md(성능 3개, 확장성 3개, 가용성 3개, 보안 10개, 신뢰성 3개, 유지보수성 3개 + SECURITY 규칙 매핑), tech-stack-decisions.md(FastAPI 0.115+, aiosqlite 0.20+, PyJWT 2.9+, Poetry 1.8+, pytest 8.3+, Pillow 10.4+, slowapi 0.1+, sse-starlette 2.1+, pydantic-settings 2.6+ 등 전체 의존성 확정)."
+**Context**: CONSTRUCTION - NFR Requirements, Step 6 - Artifact generation complete
+
+---
+
+## NFR Requirements - Approved
+**Timestamp**: 2026-04-30T00:18:00Z
+**User Input**: "다음단계 진행해줘"
+**AI Response**: "NFR Requirements 승인 확인. NFR Design 단계로 진행."
+**Context**: CONSTRUCTION - NFR Requirements, Step 9 - User approved, transitioning to NFR Design
+
+---
+
+## NFR Design - Plan & Questions Created
+**Timestamp**: 2026-04-30T00:18:30Z
+**User Input**: N/A (automated phase transition)
+**AI Response**: "NFR Design Plan 생성 완료 (bakery-table-order-nfr-design-plan.md). 5개 명확화 질문 생성 (nfr-design-questions.md): 의존성 주입 패턴, DB 커넥션 관리, 인증 미들웨어 구현, Request ID 생성, 이미지 리사이징 크기. 사용자 답변 대기."
+**Context**: CONSTRUCTION - NFR Design, Steps 1-4
+
+---
+
+## NFR Design - Answers Received & Analyzed
+**Timestamp**: 2026-04-30T00:19:00Z
+**User Input**: "단볍 완료했어"
+**AI Response**: "5개 질문 답변 확인 완료. Q1:A(최소 Depends), Q2:A(요청별 커넥션), Q3:A(Depends 함수 명시적 선언), Q4:C(Request ID 불필요), Q5:C(1920x1920px). 모순/모호성 없음. NFR Design 아티팩트 생성 완료."
+**Context**: CONSTRUCTION - NFR Design, Steps 5-6
+
+---
+
+## NFR Design - Artifacts Generated
+**Timestamp**: 2026-04-30T00:19:30Z
+**User Input**: N/A (artifact generation)
+**AI Response**: "NFR Design 아티팩트 생성 완료. nfr-design-patterns.md(인증/인가 Depends 패턴, 매장 격리, Rate Limiting, Pydantic 스키마 계층, 에러 처리 fail-closed, 트랜잭션 관리, SSE Pub/Sub, 이미지 보안 파이프라인, HTTP 보안 헤더, 로깅, 미들웨어 스택), logical-components.md(4계층 아키텍처, 인프라 컴포넌트 6개, 미들웨어 3개, 인증 Depends 2개, 서비스 인스턴스 관리, 앱 라이프사이클, 의존성 매트릭스)."
+**Context**: CONSTRUCTION - NFR Design, Step 6 - Artifact generation complete
+
+---
+
+## NFR Design - Approved
+**Timestamp**: 2026-04-30T00:20:00Z
+**User Input**: "다음 진행해줘"
+**AI Response**: "NFR Design 승인 확인. Code Generation 단계로 진행."
+**Context**: CONSTRUCTION - NFR Design, Step 9 - User approved, transitioning to Code Generation
+
+---
+
+## Code Generation - Part 1 Planning
+**Timestamp**: 2026-04-30T00:21:00Z
+**User Input**: N/A (automated phase)
+**AI Response**: "Code Generation Plan 생성 완료 (bakery-table-order-code-generation-plan.md). 14개 Step, 27개 스토리 매핑. Step 1: 프로젝트 구조, Step 2: 설정/인프라, Step 3: 예외/에러, Step 4: 스키마, Step 5: Repository, Step 6: Repository 테스트, Step 7: Service 인증, Step 8: Service 비즈니스, Step 9: Service 테스트, Step 10: Customer 라우터, Step 11: Admin 라우터, Step 12: 앱 엔트리포인트, Step 13: 시드 데이터, Step 14: 요약 문서. 사용자 승인 대기."
+**Context**: CONSTRUCTION - Code Generation, Part 1 - Planning, Steps 1-6
+
+---
+
+## Code Generation - Plan Approved
+**Timestamp**: 2026-04-30T00:22:00Z
+**User Input**: "진행해줘"
+**AI Response**: "Code Generation Plan 승인 확인. Part 2 - Generation 실행 시작."
+**Context**: CONSTRUCTION - Code Generation, Part 1 - Steps 7-8 - Plan approved
+
+---
+
+## Code Generation - Part 2 Generation Complete
+**Timestamp**: 2026-04-30T00:25:00Z
+**User Input**: "진행해줘"
+**AI Response**: "Code Generation Part 2 실행 완료. 14개 Step 모두 완료. 총 ~60개 파일 생성. 프로젝트 구조(pyproject.toml, .env.example), 설정/인프라(config, database, JWT, bcrypt, logger, rate limiter), 미들웨어(예외, 에러핸들러, 보안헤더, 인증), Pydantic 스키마(5개), Repository(7개), Service(8개), API 라우터(8개), 앱 엔트리포인트, 테스트(9개), 시드 데이터, README. 27개 스토리 100% 커버."
+**Context**: CONSTRUCTION - Code Generation, Part 2 - All steps complete
+
+---
+
+## Code Generation - SQL Review & Approval
+**Timestamp**: 2026-04-30T00:26:00Z
+**User Input**: "sql 쿼리 오류 확인해줘"
+**AI Response**: "SQL 쿼리 전체 검토 완료. 2개 문제 수정: (1) menu_repository.update()의 None 필터링 제거 + allowed_columns 화이트리스트 추가, (2) order_repository.get_next_order_number()를 COUNT→MAX 방식으로 변경하여 삭제/아카이브 주문 번호 재사용 방지."
+**Context**: CONSTRUCTION - Code Generation, SQL query review and fix
+
+---
+
+## Code Generation - Approved
+**Timestamp**: 2026-04-30T00:27:00Z
+**User Input**: "다음 진해해줘"
+**AI Response**: "Code Generation 승인 확인. Build and Test 단계로 진행."
+**Context**: CONSTRUCTION - Code Generation, Step 16 - User approved, transitioning to Build and Test
+
+---
+
+## Build and Test - Complete
+**Timestamp**: 2026-04-30T00:28:00Z
+**User Input**: N/A (automated phase)
+**AI Response**: "Build and Test 문서 생성 완료. build-instructions.md(빌드/실행 가이드), unit-test-instructions.md(31개 단위 테스트), integration-test-instructions.md(6개 통합 시나리오), performance-test-instructions.md(성능 테스트), build-and-test-summary.md(요약)."
+**Context**: CONSTRUCTION - Build and Test, Steps 1-10
+
+---
