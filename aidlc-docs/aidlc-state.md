@@ -32,10 +32,10 @@
 
 ### CONSTRUCTION PHASE
 - [x] Functional Design - EXECUTE
-- [ ] NFR Requirements - EXECUTE
-- [ ] NFR Design - EXECUTE
+- [x] NFR Requirements - EXECUTE
+- [x] NFR Design - EXECUTE
 - [ ] Infrastructure Design - SKIP (로컬 개발 우선)
-- [ ] Code Generation - EXECUTE
+- [x] Code Generation - EXECUTE
 - [ ] Build and Test - EXECUTE
 
 ### OPERATIONS PHASE

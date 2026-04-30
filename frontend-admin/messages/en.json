@@ -1,0 +1,141 @@
+{
+  "common": {
+    "confirm": "Confirm",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "save": "Save",
+    "edit": "Edit",
+    "close": "Close",
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "retry": "Retry",
+    "refresh": "Refresh",
+    "noData": "No data available",
+    "all": "All",
+    "won": "KRW"
+  },
+  "login": {
+    "title": "Admin Login",
+    "storeId": "Store Identifier",
+    "username": "Username",
+    "password": "Password",
+    "submit": "Login",
+    "error": "Login failed",
+    "locked": "Account is locked. Please try again in {minutes} minutes",
+    "required": "This field is required"
+  },
+  "dashboard": {
+    "title": "Order Dashboard",
+    "tableCard": {
+      "table": "Table {number}",
+      "totalAmount": "Total Amount",
+      "noOrders": "No orders",
+      "newOrder": "New Order"
+    },
+    "connectionStatus": {
+      "connected": "Connected",
+      "disconnected": "Disconnected",
+      "reconnecting": "Reconnecting... ({count}/5)",
+      "refreshNeeded": "Please refresh the page"
+    }
+  },
+  "table": {
+    "title": "Table {number} Detail",
+    "orders": "Orders",
+    "endSession": "End Session",
+    "endSessionConfirm": "End this session? All orders will be moved to history.",
+    "noActiveSession": "No active session",
+    "deleteOrder": "Delete Order",
+    "deleteOrderConfirm": "Delete this order?",
+    "orderNumber": "Order No.",
+    "orderTime": "Order Time",
+    "amount": "Amount",
+    "status": "Status",
+    "items": "Items"
+  },
+  "order": {
+    "status": {
+      "PENDING": "Pending",
+      "ACCEPTED": "Accepted",
+      "PREPARING": "Preparing",
+      "COMPLETED": "Completed"
+    },
+    "statusChange": {
+      "forward": "Next Status",
+      "backward": "Previous Status"
+    },
+    "detail": {
+      "title": "Order Detail",
+      "table": "Table",
+      "orderNumber": "Order No.",
+      "orderTime": "Order Time",
+      "totalAmount": "Total Amount",
+      "menuList": "Menu Items",
+      "quantity": "Qty",
+      "unitPrice": "Unit Price",
+      "subtotal": "Subtotal"
+    }
+  },
+  "menu": {
+    "title": "Menu Management",
+    "addMenu": "Add Menu",
+    "editMenu": "Edit Menu",
+    "deleteMenu": "Delete Menu",
+    "deleteConfirm": "Delete this menu item?",
+    "form": {
+      "name": "Menu Name",
+      "price": "Price",
+      "description": "Description",
+      "category": "Category",
+      "image": "Image",
+      "displayOrder": "Display Order",
+      "submit": "Save",
+      "cancel": "Cancel",
+      "nameRequired": "Menu name is required",
+      "priceRequired": "Price is required",
+      "priceRange": "Price must be between 1 and 1,000,000",
+      "categoryRequired": "Category is required",
+      "imageFormat": "Only JPEG, PNG, WebP formats are supported",
+      "imageSize": "Image size must be 5MB or less"
+    },
+    "category": {
+      "BREAD": "Bread",
+      "CAKE": "Cake",
+      "SANDWICH": "Sandwich",
+      "BEVERAGE": "Beverage",
+      "DESSERT": "Dessert"
+    }
+  },
+  "history": {
+    "title": "Order History",
+    "dateFrom": "From",
+    "dateTo": "To",
+    "selectTable": "Select Table",
+    "allTables": "All Tables",
+    "orderNumber": "Order No.",
+    "orderedAt": "Ordered At",
+    "completedAt": "Completed At",
+    "totalAmount": "Amount",
+    "status": "Status",
+    "items": "Items"
+  },
+  "nav": {
+    "dashboard": "Dashboard",
+    "menus": "Menu Management",
+    "history": "Order History",
+    "logout": "Logout"
+  },
+  "error": {
+    "boundary": {
+      "title": "Something went wrong",
+      "message": "An unexpected error occurred. Please refresh the page.",
+      "refresh": "Refresh"
+    },
+    "network": "Cannot connect to server",
+    "unauthorized": "Session expired. Please login again",
+    "forbidden": "Access denied",
+    "notFound": "Requested data not found",
+    "server": "Server error occurred",
+    "unknown": "An unknown error occurred"
+  }
+}
