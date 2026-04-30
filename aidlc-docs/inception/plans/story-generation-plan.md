@@ -3,33 +3,33 @@
 ## 실행 계획
 
 ### Phase 1: 페르소나 정의
-- [ ] 고객 페르소나 정의 (빵집 방문 고객)
-- [ ] 관리자 페르소나 정의 (빵집 매장 직원/점주)
-- [ ] 페르소나 문서 생성 (`aidlc-docs/inception/user-stories/personas.md`)
+- [x] 고객 페르소나 정의 (빵집 방문 고객)
+- [x] 관리자 페르소나 정의 (빵집 매장 직원/점주)
+- [x] 페르소나 문서 생성 (`aidlc-docs/inception/user-stories/personas.md`)
 
 ### Phase 2: 사용자 스토리 작성
-- [ ] 고객용 스토리 작성 (FR-C01 ~ FR-C05 기반)
-  - [ ] 테이블 자동 로그인 스토리
-  - [ ] 메뉴 조회/탐색 스토리
-  - [ ] 장바구니 관리 스토리
-  - [ ] 주문 생성 스토리
-  - [ ] 주문 내역 조회 스토리
-- [ ] 관리자용 스토리 작성 (FR-A01 ~ FR-A04 기반)
-  - [ ] 매장 인증 스토리
-  - [ ] 실시간 주문 모니터링 스토리
-  - [ ] 테이블 관리 스토리
-  - [ ] 메뉴 관리 스토리
-- [ ] 매장 관리 스토리 작성 (FR-S01 기반)
-  - [ ] 멀티 매장 지원 스토리
+- [x] 고객용 스토리 작성 (FR-C01 ~ FR-C05 기반)
+  - [x] 테이블 자동 로그인 스토리
+  - [x] 메뉴 조회/탐색 스토리
+  - [x] 장바구니 관리 스토리
+  - [x] 주문 생성 스토리
+  - [x] 주문 내역 조회 스토리
+- [x] 관리자용 스토리 작성 (FR-A01 ~ FR-A04 기반)
+  - [x] 매장 인증 스토리
+  - [x] 실시간 주문 모니터링 스토리
+  - [x] 테이블 관리 스토리
+  - [x] 메뉴 관리 스토리
+- [x] 매장 관리 스토리 작성 (FR-S01 기반)
+  - [x] 멀티 매장 지원 스토리
 
 ### Phase 3: 수용 기준 및 검증
-- [ ] 각 스토리에 수용 기준(Acceptance Criteria) 추가
-- [ ] INVEST 기준 검증 (Independent, Negotiable, Valuable, Estimable, Small, Testable)
-- [ ] 페르소나-스토리 매핑 확인
+- [x] 각 스토리에 수용 기준(Acceptance Criteria) 추가
+- [x] INVEST 기준 검증 (Independent, Negotiable, Valuable, Estimable, Small, Testable)
+- [x] 페르소나-스토리 매핑 확인
 
 ### Phase 4: 문서 생성
-- [ ] `aidlc-docs/inception/user-stories/stories.md` 생성
-- [ ] `aidlc-docs/inception/user-stories/personas.md` 생성
+- [x] `aidlc-docs/inception/user-stories/stories.md` 생성
+- [x] `aidlc-docs/inception/user-stories/personas.md` 생성
 
 ---
 
